@@ -9,6 +9,7 @@ A full-stack real estate platform built with the MERN stack.
 - 🧑‍💼 User registration and login
 - 💬 Contact sellers via email
 - 🛠️ Admin dashboard to manage properties
+- Home services: users can request services such as carpentry, metalwork and plumbing, and each request is routed to the relevant tradespeople.
 
 ## ⚙️ Tech Stack
 
